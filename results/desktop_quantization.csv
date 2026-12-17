@@ -1,0 +1,4 @@
+mode,clean_ood_trigger_rate,post_drift_ood_trigger_rate,clean_ece,post_drift_ece,overall_auroc_hybrid,post_drift_auroc_hybrid,post_drift_auprc_hybrid,overall_auroc,post_drift_auroc,post_drift_auprc
+qdq_int8_unmatched_fp32_ref,1.0,1.0,0.07847280952334404,0.07281962849696479,0.5231665101721439,0.5167082483221552,0.13377136263612185,,,
+qdq_int8_domain_matched_static,0.048,0.489,0.043780249759554864,0.04251176025470098,,,,0.507735620640259,0.5050033217073575,0.10806101689492544
+qdq_int8_domain_matched_ada_audit,,,0.05022928378771944,0.05379036913187309,,,,0.5194246569299119,0.5278722099964938,0.11596461665535955

@@ -1,0 +1,3 @@
+policy,mean_upload_rate,per_camera_bitrate_mbps,max_cameras_per_20mbps_ap,max_cameras_per_rtx3090
+edge_int8_fixed30_jpeg,0.3005,0.8221,19,44
+ada_audit_iot_int8,0.1204,0.3293,48,110

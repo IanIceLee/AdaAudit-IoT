@@ -1,0 +1,16 @@
+{
+  "edge": "Jetson Orin Nano Super",
+  "cloud": "RTX 3090",
+  "engine_environment": {
+    "torch": "2.5.0a0+872d972e41.nv24.08",
+    "torchvision": "0.20.0a0",
+    "tensorrt": "10.3.0",
+    "python": "3.10"
+  },
+  "reference_fps": 30,
+  "deadline_ms_test": 33.33,
+  "capacity_link_mbps": 20,
+  "capacity_utilization": 0.8,
+  "jpeg224_kb_per_uploaded_frame": 11.4,
+  "measured_rtx3090_convnext_imgs_per_sec": 400.31
+}

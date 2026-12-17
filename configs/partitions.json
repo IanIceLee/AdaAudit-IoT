@@ -1,0 +1,35 @@
+{
+  "VisA": {
+    "grouping": "category + class + 25-frame contiguous block",
+    "counts": {
+      "D_backbone_train": 3785,
+      "D_audit_test": 3250,
+      "D_val": 1625,
+      "D_probe_train": 2161
+    }
+  },
+  "KSDD2": {
+    "grouping": "official train/test partition + sequential 20-frame block groups",
+    "counts": {
+      "D_backbone_train": 1233,
+      "D_probe_train": 640,
+      "D_val": 460,
+      "D_audit_test": 1004
+    }
+  },
+  "BSData": {
+    "grouping": "source prefix + first 8 digits (YYYYMMDD) of acquisition timestamp",
+    "counts": {
+      "D_backbone_train": 440,
+      "D_val": 169,
+      "D_probe_train": 222,
+      "D_audit_test": 273
+    }
+  },
+  "MagneticTile": {
+    "grouping": "External evaluation only",
+    "counts": {
+      "OOD": 1344
+    }
+  }
+}

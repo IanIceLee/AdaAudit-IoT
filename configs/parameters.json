@@ -1,0 +1,27 @@
+{
+  "ORD-DTR": {
+    "window": 64,
+    "gate_threshold": 0.15,
+    "step_clean": 0.04,
+    "step_drift": 0.22,
+    "prior_clean": 0.1,
+    "prior_drift": 0.005,
+    "cloud_weight": 0.3,
+    "change_threshold": 0.22,
+    "pullback": 0.12
+  },
+  "VGD-DPC": {
+    "clean": 0.08,
+    "maintenance": 0.125,
+    "burst": 0.38,
+    "tilt_min": 0.5,
+    "tilt_max": 2.5
+  },
+  "auditor": {
+    "false_positive_cost": 1,
+    "false_negative_cost": 5,
+    "alpha": 0.05,
+    "rho": 0.015,
+    "warmup": 25
+  }
+}

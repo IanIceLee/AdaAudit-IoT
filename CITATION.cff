@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this research artifact if you use its partitions or analysis scripts."
+type: software
+title: "AdaAudit-IoT: Experiment partitions, results and analysis scripts"
+authors:
+  - family-names: Li
+    given-names: Yanbing
+repository-code: "https://github.com/IanIceLee/AdaAudit-IoT"

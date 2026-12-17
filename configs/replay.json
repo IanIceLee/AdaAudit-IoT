@@ -1,0 +1,63 @@
+{
+  "streams": {
+    "factory_duty_cycle_7stage": [
+      "clean",
+      "clean",
+      "blur",
+      "clean",
+      "dark_low_contrast",
+      "clean",
+      "sensor_noise"
+    ],
+    "continuous_shift_4stage": [
+      "clean",
+      "blur",
+      "dark_low_contrast",
+      "sensor_noise"
+    ]
+  },
+  "main_seed_indices": [
+    0,
+    29
+  ],
+  "random_matched_seed_offset": 50000,
+  "cloud_delay_frames": 1,
+  "human_delay_frames": 15,
+  "human_fraction": 0.05,
+  "cloud_drop_probability": 0,
+  "recalibration_fixed_upload": 0.3,
+  "offloading_fixed_upload": [
+    0.15,
+    0.3
+  ],
+  "offloading_calibrator": "online_dual_gated",
+  "stress": {
+    "seed_indices": [
+      0,
+      19
+    ],
+    "packet_loss": [
+      0,
+      0.15,
+      0.3
+    ],
+    "delay_frames": [
+      5,
+      15,
+      30,
+      60
+    ],
+    "budget_fraction": [
+      0.03,
+      0.05,
+      0.1
+    ],
+    "packet_loss_comparator_upload": 0.2,
+    "delay_comparator_upload": 0.3
+  },
+  "sensitivity_streams": {
+    "wireless_packet_drop_sweep": "factory_duty_cycle_7stage",
+    "oracle_delay_sweep": "continuous_shift_4stage",
+    "human_budget_and_mar_mnar_sweep": "factory_duty_cycle_7stage"
+  }
+}
